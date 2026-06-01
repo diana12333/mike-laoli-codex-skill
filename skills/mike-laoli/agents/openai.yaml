@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mike LaoLi"
+  short_description: "中文海外职场软技能、升职、开会、向上管理与办公室政治教练"
+  default_prompt: "Use $mike-laoli to help me handle an overseas workplace politics, promotion, meeting, or manager communication situation."
